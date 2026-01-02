@@ -77,4 +77,10 @@ dependencies {
 
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     debugImplementation("androidx.compose.ui:ui-tooling")
+
+    // Retrofit dependency
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+
+    // Retrofit aux lib to convert JSON into primitives kotlin data
+    implementation("com.squareup.retrofit2:converter-scalars:2.9.0")
 }
